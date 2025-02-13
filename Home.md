@@ -2,6 +2,14 @@ Welcome to the Unofficial MeldaProduction Wiki! Let's call it MUnofficialWiki
 
 ***
 
+## Unofficial MeldaProduction Wiki Disclaimer
+
+This website is an unofficial wiki dedicated to MeldaProduction plugins. It is not affiliated with, endorsed by, or sponsored by MeldaProduction. All trademarks, product names, and logos belong to their respective owners.
+
+The content on this wiki is created by the community and is for informational and educational purposes only. While we strive for accuracy, we do not guarantee the completeness or correctness of the information.
+
+We do not host or distribute any copyrighted material, software files, or proprietary documentation from MeldaProduction. If you are the owner of any content and believe it should be removed, please contact us.
+
 ## Contents
 
 [List of Plugins](https://github.com/zedeloc/MUnofficialWiki/wiki/List-of-Plugins)
