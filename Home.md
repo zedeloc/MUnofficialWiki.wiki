@@ -4,14 +4,7 @@ Welcome to the Unofficial MeldaProductions Wiki! Lets call it MUnofficialWiki ;)
 
 ## Contents
 
-### By Type
-
-### Alphabetical
-> * [MAGC](https://github.com/zedeloc/Unofficial-MeldaProductions-Wiki/wiki/MAGC)
-> * Mwhat 
-> * MWhen 
-> * MWhere 
-> * MWhy
+[List of Plugins](https://github.com/zedeloc/MUnofficialWiki/wiki/List-of-Plugins)
  
 
 ## What's the point?
