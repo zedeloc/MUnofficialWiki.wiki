@@ -4,7 +4,7 @@ Welcome to the Unofficial MeldaProductions Wiki! Lets call it MUnofficialWiki ;)
 
 ## Contents:
 
-> * MWho
+> * [MAGC](https://github.com/zedeloc/Unofficial-MeldaProductions-Wiki/wiki/MAGC)
 > * Mwhat 
 > * MWhen 
 > * MWhere 
