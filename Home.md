@@ -13,4 +13,10 @@ This is intended to be an UNOFFICIAL wiki for all of MeldaProduction's plugins. 
 
 ### Next steps:
 
-After this scaffolding is built, the plugin pages should be filled out and more in depth articles can be made and linked to individual plugins. More in depth articles on MSoundFactory, it's official instruments, and how to make your own instruments should be made. A rundown on how all Melda Plugins have the same general layout should be made. 
+After this scaffolding is built, the plugin pages need to be fleshed out.  
+
+More in depth articles can be embarked on... this is especially encouraged for MSoundFactory, it's official instruments, and how to make your own instruments (maybe with a focus on all the different approaches, physical modeling, samples, additive/subtractive/FM synthesis).  
+  
+A rundown on how all Melda Plugins have the same general layout should be made. 
+  
+Any other ideas??
