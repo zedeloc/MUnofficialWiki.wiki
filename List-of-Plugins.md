@@ -6,7 +6,40 @@ MSoundFactory/LE/Player<br>
 ## Effects
 <table border="0">
  <tr>
-    <td>MAGC</td>
+    <td>MAGC<br>
+MAmp<br>
+MAnalyzer<br>
+MAutoAlign<br>
+MAutoDynamicEq<br>
+MAutoEqualizer<br>
+MAutoPitch<br>
+MAutoStereoFix<br>
+MAutoVolume<br>
+MAutopan<br>
+MBandPass<br>
+MBassador<br>
+MBitFun<br>
+MCCGenerator<br>
+MCabinet<br>
+MCenter<br>
+MChannelMatrix<br>
+MCharacter<br>
+MCharmVerb<br>
+MChorusMB<br>
+MComb/MB<br>
+MCompare<br>
+MCompressor<br>
+MConvolutionEZ<br>
+MConvolutionMB<br>
+MDelay/MB<br>
+MDistortionMB<br>
+MDoubleTracker<br>
+MDrumEnhancer<br>
+MDrumLeveler<br>
+MDrumReplacer<br>
+MDrumStrip<br>
+MDynamicEq<br>
+</td>
     <td>MDynamics</td>
     <td>MSpectralDynamics</td>
  </tr>
