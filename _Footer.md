@@ -1,3 +1,1 @@
 Info on this wiki will often reference [MeldaProduction's Official Documentation](https://www.meldaproduction.com/documentation/) and [MeldaProduction's KVR Forum](https://www.kvraudio.com/forum/viewforum.php?f=138).  
-  
-If MeldaProduction does not appreciate this unofficial wiki, I will remove this repo at their request. I do this because I really enjoy MeldaProduction's plugins and believe that everyone could benefit from an open and available wiki that is user-friendly and user updatable.
