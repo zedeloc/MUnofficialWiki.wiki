@@ -1,1 +1,1 @@
-Info on pages will often reference [MeldaProduction's Documentation](https://www.meldaproduction.com/documentation/), [MeldaProduction's KVR Forum](https://www.kvraudio.com/forum/viewforum.php?f=138), and user experience.
+Info on pages will often reference [MeldaProduction's Documentation](https://www.meldaproduction.com/documentation/) and [MeldaProduction's KVR Forum](https://www.kvraudio.com/forum/viewforum.php?f=138).
