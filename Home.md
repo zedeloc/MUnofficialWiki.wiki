@@ -9,7 +9,7 @@ Welcome to the Unofficial MeldaProductions Wiki! Let's call it MUnofficialWiki
 
 ## What's the point?
 
-This is intended to be an UNOFFICIAL wiki for all of MeldaProduction's plugins. **The biggest concern is making a resource that is easy to use and straight forward.** The first goal is to make a page for each plugin, excluding different types of the same plugin (i.e. LE, MB, Player). Plugins with multiple versions should only have one base page. The differences can be explained on that single page. Each plugin's respective page should contain subsections for plugin overviews, control descriptions, use cases, version differences (LE, MB, Core, etc...), tips and tricks, basic history, and quotes from MeldaProduction's employees that confirm reveal important aspects of a plugin. 
+This is intended to be an UNOFFICIAL wiki for all of MeldaProduction's plugins. **The biggest concern is making a resource that is easy to use and straight forward.** The first goal is to make a page for each plugin, excluding different types of the same plugin (i.e. LE, MB, Player). Plugins with multiple versions should only have one base page. The differences can be explained on that single page. Each plugin's respective page should contain subsections for plugin overviews, control descriptions, use cases, version differences (LE, MB, Core, etc...), tips and tricks, basic history, and quotes from MeldaProduction's employees that confirm or reveal important aspects of a plugin, provide insight, or provide tips and tricks. 
 ### Next steps:
 
 After this scaffolding is built, the plugin pages need to be fleshed out.  
