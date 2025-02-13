@@ -12,3 +12,9 @@ Psycho-acoustic prefiltering:
 Set output gain:
 
 Side-chain listen:
+
+## Uses
+
+## Tips and Tricks
+
+## Changelog
