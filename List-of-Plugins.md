@@ -6,7 +6,7 @@ MSoundFactory/LE/Player<br>
 ## Effects
 <table border="0">
  <tr>
-    <td>[MAGC](https://github.com/zedeloc/MUnofficialWiki/wiki/MAGC)<br>
+    <td><a href="https://github.com/zedeloc/MUnofficialWiki/wiki/MAGC">MAGC</a><br>
 MAmp<br>
 MAnalyzer<br>
 MAutoAlign<br>
