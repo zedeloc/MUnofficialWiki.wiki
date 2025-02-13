@@ -4,6 +4,18 @@ MPowerSynth<br>
 MSoundFactory/LE/Player<br>
 
 ## Effects
+<table border="0">
+ <tr>
+    <td>MAGC</td>
+    <td>MDynamics</td>
+    <td>MSpectralDynamics</td>
+ </tr>
+ <tr>
+    <td>Lorem ipsum ...</td>
+    <td>Lorem ipsum ...</td>
+ </tr>
+</table>
+
 MAGC<br>
 MAmp<br>
 MAnalyzer<br>
