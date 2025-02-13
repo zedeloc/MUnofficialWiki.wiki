@@ -2,8 +2,11 @@ Welcome to the Unofficial MeldaProductions Wiki! Lets call it MUnofficialWiki ;)
 
 ***
 
-## Contents:
+## Contents
 
+### By Type
+
+### Alphabetical
 > * [MAGC](https://github.com/zedeloc/Unofficial-MeldaProductions-Wiki/wiki/MAGC)
 > * Mwhat 
 > * MWhen 
