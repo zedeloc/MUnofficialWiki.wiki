@@ -9,14 +9,14 @@ MAGC, or MAutoGainCompensation, automatically matches the loudness of a track to
 > * MWhy
 
 ## Controls:
-### Input
+Input:
 
-### Output
+Output:
 
-### Range
+Range:
 
-### Psycho-acoustic prefiltering
+Psycho-acoustic prefiltering:
 
-### Set output gain
+Set output gain:
 
-### Side-chain listen
+Side-chain listen:
