@@ -14,10 +14,3 @@ This is intended to be an UNOFFICIAL wiki for all of MeldaProduction's plugins. 
 ### Next steps:
 
 After this scaffolding is built, the plugin pages should be filled out and more in depth articles can be made and linked to individual plugins. More in depth articles on MSoundFactory, it's official instruments, and how to make your own instruments should be made. A rundown on how all Melda Plugins have the same general layout should be made. 
-
-
-***
-
-### LOOK!
-
-If MeldaProductions does not appreciate this, I will remove this repo at their request. I do this because I love MeldaProduction's plugins and believe that everyone could benefit from an open and available wiki that is user-friendly and user updatable.
